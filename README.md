@@ -120,7 +120,7 @@ The application uses:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/courier-management-system.git
+git clone https://github.com/RashmiChauhan/courier-management-system.git
 cd courier-management-system
 ```
 
